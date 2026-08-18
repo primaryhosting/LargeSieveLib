@@ -36,13 +36,13 @@ theorem additive_large_sieve
       ≤ (2 * Real.pi * N + 1 / δ) * coeffMass a M N := by
   sorry -- trusted-contract placeholder (challenge statement)
 
+open scoped Classical in
 /-- **Multiplicative large sieve** (v0.2 conservative constant).
 
   ∑_{q ≤ Q} (q/φ(q)) ∑*_{χ mod q primitive} ‖∑ a_n χ(n)‖²
     ≤ (2πN + Q²) · ∑ ‖a_n‖².
 
 Trusted-contract placeholder: to be proved in the solution library, never here. -/
-open scoped Classical in
 theorem multiplicative_large_sieve
     (a : ℕ → ℂ) (M N Q : ℕ) (hQ : 0 < Q) :
     ∑ q ∈ Finset.Icc 1 Q,

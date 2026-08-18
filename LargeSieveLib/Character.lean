@@ -41,10 +41,10 @@ theorem charSum_eq_gaussSum_inv_mul_expSum
       = ∑ b : ZMod q, χ⁻¹ b * expSum a M N ((b.val : ℝ) / q) := by
   sorry
 
+open scoped Classical in
 /-- Primitive character sum bound: the φ(q)-normalised primitive-character
 mass at modulus `q` is dominated by the exponential-sum mass at the reduced
 Farey points with denominator `q`. -/
-open scoped Classical in
 theorem primitiveCharSum_le
     (q : ℕ) [NeZero q] (a : ℕ → ℂ) (M N : ℕ) :
     ((q : ℝ) / (Nat.totient q : ℝ)) *

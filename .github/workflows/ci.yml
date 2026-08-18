@@ -62,7 +62,20 @@ jobs:
           lake env lean scripts/print_axioms.lean | tee /tmp/axioms.txt
           # While red, sorryAx is expected; gate only on axioms outside the
           # permitted set plus sorryAx (which is tracked by placeholder count).
-          ! grep -vE "sorryAx|propext|Quot\.sound|Classical\.choice|^'|^#|axioms" /tmp/axioms.txt | grep -q "axiom" || true
+          python3 - <<'EOF'
+          import re, sys
+          permitted = {"propext", "Quot.sound", "Classical.choice", "sorryAx"}
+          text = open("/tmp/axioms.txt").read()
+          bad = set()
+          for m in re.finditer(r"depends on axioms: \[([^\]]*)\]", text):
+              for ax in m.group(1).split(","):
+                  ax = ax.strip()
+                  if ax and ax not in permitted:
+                      bad.add(ax)
+          if bad:
+              sys.exit(f"forbidden axioms: {sorted(bad)}")
+          print("axiom audit clean (permitted set + sorryAx only)")
+          EOF
 
       - name: Comparator
         # Requires the Lean Comparator binary (PrimeGapsLib schema config in

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-08-18T20:47:10.345468+00:00",
+  "generated_at": "2026-08-18T21:05:27.792300+00:00",
   "generator": "scripts/gen_status.py (4-state model: red/amber/green/mathlib)",
   "policy": {
     "green_requires": [
@@ -13,7 +13,7 @@
   },
   "counts": {
     "states": {
-      "red": 18,
+      "red": 20,
       "mathlib": 2
     },
     "statement_placeholders": 2,
@@ -22,9 +22,9 @@
   "forbidden_token_hits": [],
   "build": null,
   "declarations": {
-    "LargeSieve.additive_large_sieve": {
-      "file": "LargeSieveLib/Additive.lean",
-      "kind": "library",
+    "LargeSieve.additive_large_sieve [statement-contract]": {
+      "file": "Statement/LargeSieve.lean",
+      "kind": "statement-contract",
       "sorries": 1,
       "state": "red",
       "evidence": {
@@ -43,13 +43,13 @@
         }
       }
     },
-    "LargeSieve.multiplicative_large_sieve": {
-      "file": "LargeSieveLib/Multiplicative.lean",
+    "LargeSieve.additive_large_sieve [library]": {
+      "file": "LargeSieveLib/Additive.lean",
       "kind": "library",
       "sorries": 1,
       "state": "red",
       "evidence": {
-        "statement_hash": "f78d63ce7a57f157082e3061ab2f2b709378de3179ba7832899834699ccfb1d8",
+        "statement_hash": "caa569e5500ca80d3b695932633093bf0bd91e6a7d40f94592002f00208f7a0a",
         "generated_proof_hash": null,
         "lean_revision": null,
         "mathlib_revision": null,
@@ -386,6 +386,48 @@
       "state": "red",
       "evidence": {
         "statement_hash": "a9554f39e602ca1afa8dcf5b7b295f6b87d8611cb861d1d5ef221fdd59e9808d",
+        "generated_proof_hash": null,
+        "lean_revision": null,
+        "mathlib_revision": null,
+        "build_result": null,
+        "print_axioms_output": null,
+        "comparator_result": null,
+        "independent_verification": null,
+        "human_review": {
+          "reviewer": null,
+          "date": null,
+          "status": null
+        }
+      }
+    },
+    "LargeSieve.multiplicative_large_sieve [statement-contract]": {
+      "file": "Statement/LargeSieve.lean",
+      "kind": "statement-contract",
+      "sorries": 1,
+      "state": "red",
+      "evidence": {
+        "statement_hash": "f78d63ce7a57f157082e3061ab2f2b709378de3179ba7832899834699ccfb1d8",
+        "generated_proof_hash": null,
+        "lean_revision": null,
+        "mathlib_revision": null,
+        "build_result": null,
+        "print_axioms_output": null,
+        "comparator_result": null,
+        "independent_verification": null,
+        "human_review": {
+          "reviewer": null,
+          "date": null,
+          "status": null
+        }
+      }
+    },
+    "LargeSieve.multiplicative_large_sieve [library]": {
+      "file": "LargeSieveLib/Multiplicative.lean",
+      "kind": "library",
+      "sorries": 1,
+      "state": "red",
+      "evidence": {
+        "statement_hash": "f78d63ce7a57f157082e3061ab2f2b709378de3179ba7832899834699ccfb1d8",
         "generated_proof_hash": null,
         "lean_revision": null,
         "mathlib_revision": null,

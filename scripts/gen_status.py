@@ -110,6 +110,15 @@ def scan():
                 totals["library_placeholders"] += n_sorry
             if not block.lstrip().startswith(("def", "noncomputable def")):
                 key = f"LargeSieve.{name}" if not name.startswith("LargeSieve.") else name
+                # The two headline theorems are declared with the SAME fully
+                # qualified name in both the trusted challenge (Statement) and
+                # the untrusted solution (LargeSieveLib) environments — that is
+                # the Comparator design. Disambiguate so neither record is
+                # silently clobbered.
+                if key in decls:
+                    prev = decls.pop(key)
+                    decls[f"{key} [{prev['kind']}]"] = prev
+                    key = f"{key} [{'statement-contract' if is_statement else 'library'}]"
                 decls[key] = {
                     "file": rel,
                     "kind": "statement-contract" if is_statement else "library",

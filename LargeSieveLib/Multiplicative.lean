@@ -21,9 +21,9 @@ open scoped BigOperators
 
 namespace LargeSieve
 
+open scoped Classical in
 /-- **Multiplicative large sieve** (v0.2 conservative constant) — solution
 side. -/
-open scoped Classical in
 theorem multiplicative_large_sieve
     (a : ℕ → ℂ) (M N Q : ℕ) (hQ : 0 < Q) :
     ∑ q ∈ Finset.Icc 1 Q,
