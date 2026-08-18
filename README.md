@@ -12,7 +12,11 @@ harness — not a body of completed proofs.
 
 This package targets the **classical Bombieri–Vinogradov lane** (single primes
 in arithmetic progressions, on average over moduli) — not the Hardy–Littlewood
-prime-pair-correlation lane.
+prime-pair-correlation lane. The eventual downstream consumer is Axiom Math's
+public [PrimeGapsLib](https://github.com/AxiomMath/PrimeGapsLib), whose
+`BombieriVinogradov : Prop` (stated Mathlib-only in their `Challenge/Basic.lean`)
+is the exact hypothesis a future bridge must discharge — verified against
+upstream commit `1faa7b14e82d` (2026-08-18); see `docs/AXIOM-COMPAT.md`.
 
 ## Headline targets (v0.2 constants — decision record)
 
@@ -38,7 +42,8 @@ derivative contribution and recovers the classical `πN + δ⁻¹` constant.
 |---|---|
 | `Statement/` | Trusted challenge library: shared definitions + the two headline theorem statements (2 intentional contract placeholders, never proved here) |
 | `LargeSieveLib/` | Untrusted solution library: analytic, Farey, and character tracks + solution-side headline declarations (all red) |
-| `comparator.json` | Lean Comparator config, current PrimeGapsLib schema (`challenge_module`/`solution_module`/`theorem_names`/`permitted_axioms`/`enable_nanoda`) |
+| `comparator.json` | Lean Comparator config, current PrimeGapsLib schema (`challenge_module`/`solution_module`/`theorem_names`/`permitted_axioms`/`enable_nanoda`) — field-for-field confirmed against `AxiomMath/PrimeGapsLib@1faa7b14e82d` `Comparator/comparator.json`; run with `lake env comparator comparator.json` (Linux) |
+| `docs/AXIOM-COMPAT.md` | Cross-check of this repo against the real public AxiomMath/PrimeGapsLib (BV Prop verbatim, schema, toolchain matrix, adapter plan) |
 | `scripts/gen_status.py` | Status generator, 4-state model (`red`/`amber`/`green`/`mathlib`) with per-declaration evidence records |
 | `scripts/print_axioms.lean` | Declaration-level axiom audit — run with `lake env lean scripts/print_axioms.lean` (no `--run`) |
 | `.github/workflows/ci.yml` | build · exact placeholder count · forbidden-token scan · axiom audit · Comparator · status generation |

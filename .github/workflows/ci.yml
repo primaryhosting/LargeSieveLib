@@ -71,7 +71,10 @@ jobs:
         # with an explicit notice until the binary is available in CI.
         run: |
           if command -v comparator >/dev/null 2>&1; then
-            comparator --config comparator.json
+            # Upstream-documented invocation (AxiomMath/PrimeGapsLib@1faa7b1
+            # README): config path is a positional argument, run under
+            # `lake env`. Linux-only per leanprover/comparator.
+            lake env comparator comparator.json
           else
             echo "::warning::Comparator binary not available in CI image; gate NOT satisfied (green is impossible without it)."
           fi

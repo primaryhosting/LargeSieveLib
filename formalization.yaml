@@ -12,8 +12,10 @@ toolchain:
   mathlib: v4.32.0
   note: >
     One exact stable release pair. The Axiom PrimeGapsLib compatibility lane
-    (Lean 4.33-rc) will be a thin adapter branch, never a claim that this
-    repository tracks "Mathlib master".
+    (their exact pin: leanprover/lean4:v4.33.0-rc1, Mathlib rev
+    288f16d9a0718923, verified against AxiomMath/PrimeGapsLib@1faa7b14e82d)
+    will be a thin adapter branch, never a claim that this repository tracks
+    "Mathlib master". See docs/AXIOM-COMPAT.md.
 
 # Counts are GENERATED from source by scripts/gen_status.py and enforced
 # exactly in CI. Trusted contract holes and library holes are distinguished.

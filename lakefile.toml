@@ -9,8 +9,12 @@ autoImplicit = false
 # One exact stable release pair. Never claim "Mathlib master" alongside a
 # fixed Lean release (audit §3, "Contradictory toolchain statements").
 # Lean v4.32.0 matches brockian-mathematics; the Axiom PrimeGapsLib
-# compatibility lane (Lean 4.33-rc) is a separate thin adapter branch, not
-# this repository.
+# compatibility lane (their exact pin: leanprover/lean4:v4.33.0-rc1, Mathlib
+# rev 288f16d9a07189233a9bc5e1c143c38d1f3f4d37, verified against
+# AxiomMath/PrimeGapsLib@1faa7b14e82d) is a separate thin adapter branch,
+# not this repository. NOTE: upstream uses the Lean module system
+# (`module` / `public import` / `@[expose] public section`); the adapter
+# branch must be module-system compatible. See docs/AXIOM-COMPAT.md.
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4"
