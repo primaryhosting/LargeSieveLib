@@ -18,7 +18,7 @@ autoImplicit = false
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4"
-rev = "v4.32.0"
+rev = "v4.28.0"
 
 # Trusted challenge environment (human-authored theorem contract).
 # Globs include the root module itself plus submodules: with `.+` alone the

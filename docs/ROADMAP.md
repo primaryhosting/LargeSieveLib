@@ -73,7 +73,7 @@ see docs/AXIOM-COMPAT.md for details):
   (`lean-toolchain`), Mathlib rev
   `288f16d9a07189233a9bc5e1c143c38d1f3f4d37` (`lakefile.toml`), plus a
   dependency on Axiom's fork of PrimeNumberTheoremAnd. Ours: Lean/Mathlib
-  `v4.32.0`.
+  `v4.28.0` (Aristotle-validated pair); compatibility lanes: brockian-mathematics at 4.32.0, Axiom PrimeGapsLib adapter at 4.33.0-rc1 + module system.
 - **Their code uses the Lean module system** (`module`, `public import`,
   `@[expose] public section`) — the adapter branch must be module-system
   compatible, not just version-bumped.

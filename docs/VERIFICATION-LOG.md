@@ -103,3 +103,14 @@ Full-repo static review against docs/AUDIT-2026-08-18.md. Results:
    while claiming to be a gate). Replaced with a real parser of
    `#print axioms` output gating on any axiom outside
    {propext, Quot.sound, Classical.choice, sorryAx}.
+
+## 2026-08-18 — Aristotle cloud elaboration: PASS
+Project 74c96dda / task c0f68f99 (COMPLETE). Verdict: PASS — every definition
+and both headline theorem statements elaborate against Mathlib; `lake build
+Statement` succeeded (8,029 jobs); only diagnostics are the two intended
+contract placeholders. Flagged risks resolved by direct check: DirichletCharacter
+fintype instance is total (no NeZero needed); Classical scoping on the
+primitivity filter confirmed load-bearing; integer centre confirmed
+(centre 3 4 = 5). One build-config blocker (toolchain/Mathlib skew) repaired by
+Aristotle: validated pin adopted = leanprover/lean4:v4.28.0 + mathlib v4.28.0.
+Full report: docs/VALIDATION-2026-08-18.md. Publication gate: CLEARED.

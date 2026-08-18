@@ -8,8 +8,8 @@ lane: classical-bombieri-vinogradov
 license: Apache-2.0
 
 toolchain:
-  lean: leanprover/lean4:v4.32.0
-  mathlib: v4.32.0
+  lean: leanprover/lean4:v4.28.0
+  mathlib: v4.28.0
   note: >
     One exact stable release pair. The Axiom PrimeGapsLib compatibility lane
     (their exact pin: leanprover/lean4:v4.33.0-rc1, Mathlib rev

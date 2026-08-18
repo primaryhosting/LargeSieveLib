@@ -2,7 +2,7 @@
 
 > **LargeSieveLib is a proposed Mathlib-only formalization of the additive and multiplicative large sieve, designed as the first upstream component of a future unconditional Bombieri–Vinogradov pipeline. It does not yet prove Bombieri–Vinogradov or make PrimeGapsLib unconditional.**
 
-Apache-2.0. Lean `v4.32.0`, Mathlib `v4.32.0` (one exact stable release pair;
+Apache-2.0. Lean `v4.28.0`, Mathlib `v4.28.0` (the pair validated by Aristotle cloud elaboration, 2026-08-18) (one exact stable release pair;
 see `lean-toolchain` and `lakefile.toml`).
 
 **Status: entirely red.** Every theorem in this repository is a `sorry`'d

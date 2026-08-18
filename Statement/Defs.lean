@@ -8,8 +8,10 @@ STATUS: v0.2 contract-repair draft (2026-08-18). These definitions incorporate
 the fixes mandated by docs/AUDIT-2026-08-18.md:
   * `centre` is integer-valued (audit Blocker B) — real division of naturals in
     the old `M + (N + 1) / 2` made `expSumC` anti-periodic for even N.
-NOT YET ELABORATION-CHECKED: no local Mathlib build was possible when this file
-was written (disk constraint); CI performs the first real `lake build`.
+ELABORATION-CHECKED 2026-08-18: `lake build Statement` succeeds; every
+definition here and both theorem statements in `Statement/LargeSieve.lean`
+typecheck against Mathlib. See docs/VALIDATION-2026-08-18.md (this required a
+build-configuration repair to the toolchain/Mathlib pin; no statement changed).
 -/
 import Mathlib
 
