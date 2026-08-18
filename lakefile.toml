@@ -1,0 +1,30 @@
+name = "LargeSieveLib"
+version = "0.2.0"
+defaultTargets = ["Statement", "LargeSieveLib"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+# One exact stable release pair. Never claim "Mathlib master" alongside a
+# fixed Lean release (audit §3, "Contradictory toolchain statements").
+# Lean v4.32.0 matches brockian-mathematics; the Axiom PrimeGapsLib
+# compatibility lane (Lean 4.33-rc) is a separate thin adapter branch, not
+# this repository.
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.32.0"
+
+# Trusted challenge environment (human-authored theorem contract).
+[[lean_lib]]
+name = "Statement"
+roots = ["Statement"]
+globs = ["Statement.+"]
+
+# Untrusted solution environment. Must NOT import Statement.LargeSieve
+# (it re-declares the headline theorem names for Comparator).
+[[lean_lib]]
+name = "LargeSieveLib"
+roots = ["LargeSieveLib"]
+globs = ["LargeSieveLib.+"]

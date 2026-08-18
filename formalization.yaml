@@ -1,0 +1,60 @@
+# LargeSieveLib formalization manifest (v0.2 contract-repair)
+# Provenance is written in FUTURE TENSE until evidence exists
+# (docs/AUDIT-2026-08-18.md §3, "Provenance is written as completed work").
+
+id: large-sieve-lib
+version: 0.2.0
+lane: classical-bombieri-vinogradov
+license: Apache-2.0
+
+toolchain:
+  lean: leanprover/lean4:v4.32.0
+  mathlib: v4.32.0
+  note: >
+    One exact stable release pair. The Axiom PrimeGapsLib compatibility lane
+    (Lean 4.33-rc) will be a thin adapter branch, never a claim that this
+    repository tracks "Mathlib master".
+
+# Counts are GENERATED from source by scripts/gen_status.py and enforced
+# exactly in CI. Trusted contract holes and library holes are distinguished.
+placeholders:
+  statement_contract: 2   # Statement/LargeSieve.lean — intentional, never proved there
+  library: 18             # 16 supporting lemmas + 2 solution-side headline re-declarations
+  generated_by: scripts/gen_status.py
+
+status_model: red | amber | green | mathlib   # see scripts/gen_status.py
+
+# ---------------------------------------------------------------------------
+# Provenance (future tense — nothing below has happened yet)
+# ---------------------------------------------------------------------------
+provenance:
+  plan: >
+    Proof bodies WILL BE generated with Aristotle and re-derived independently
+    with AXLE. No such run has occurred yet; the package is entirely red.
+    After each closure, a per-declaration evidence record WILL BE attached
+    containing: source statement hash; generated proof hash; Lean and Mathlib
+    revisions; local build result; #print axioms output; Comparator result;
+    AXLE/independent-verifier result; human reviewer and date.
+  evidence_records: status.json   # empty/null fields until real events occur
+  source_recovery_note: >
+    The original uploaded archive reviewed by the 2026-08-18 audit could not
+    be recovered on the authoring machine (the archive at the recorded path
+    contained unrelated files). This v0.2 tree was reconstructed from the
+    audit's quoted declarations, definitions, and dependency graph, with the
+    audit's Phase-0 repairs applied. The audit reported 14 library + 2
+    trusted-contract placeholders in the original; that split could not be
+    independently re-verified. This tree's true generated counts are 18
+    library + 2 trusted-contract placeholders (the 3 audit-mandated Farey
+    bookkeeping nodes and hasDerivAt_expSumC account for the difference,
+    minus any original nodes the audit did not name).
+
+novelty_claim: >
+  I found no public Lean/Mathlib implementation of the full
+  additive-and-multiplicative large-sieve package in the repositories
+  searched.
+
+positioning: >
+  LargeSieveLib is a proposed Mathlib-only formalization of the additive and
+  multiplicative large sieve, designed as the first upstream component of a
+  future unconditional Bombieri-Vinogradov pipeline. It does not yet prove
+  Bombieri-Vinogradov or make PrimeGapsLib unconditional.

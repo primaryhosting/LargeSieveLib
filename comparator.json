@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Statement.LargeSieve",
+  "solution_module": "LargeSieveLib",
+  "theorem_names": [
+    "LargeSieve.additive_large_sieve",
+    "LargeSieve.multiplicative_large_sieve"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,418 @@
+{
+  "generated_at": "2026-08-18T20:47:10.345468+00:00",
+  "generator": "scripts/gen_status.py (4-state model: red/amber/green/mathlib)",
+  "policy": {
+    "green_requires": [
+      "sorry-free build",
+      "declaration-level axiom audit clean (permitted: propext, Quot.sound, Classical.choice)",
+      "Comparator acceptance against untouched statement commit",
+      "independent verification recorded (AXLE recheck or reconstruction)",
+      "human review recorded"
+    ],
+    "note": "gen_status.py alone can NEVER mark a node green; comparator, independent verification and human review evidence must be recorded by their own real runs."
+  },
+  "counts": {
+    "states": {
+      "red": 18,
+      "mathlib": 2
+    },
+    "statement_placeholders": 2,
+    "library_placeholders": 18
+  },
+  "forbidden_token_hits": [],
+  "build": null,
+  "declarations": {
+    "LargeSieve.additive_large_sieve": {
+      "file": "LargeSieveLib/Additive.lean",
+      "kind": "library",
+      "sorries": 1,
+      "state": "red",
+      "evidence": {
+        "statement_hash": "caa569e5500ca80d3b695932633093bf0bd91e6a7d40f94592002f00208f7a0a",
+        "generated_proof_hash": null,
+        "lean_revision": null,
+        "mathlib_revision": null,
+        "build_result": null,
+        "print_axioms_output": null,
+        "comparator_result": null,
+        "independent_verification": null,
+        "human_review": {
+          "reviewer": null,
+          "date": null,
+          "status": null
+        }
+      }
+    },
+    "LargeSieve.multiplicative_large_sieve": {
+      "file": "LargeSieveLib/Multiplicative.lean",
+      "kind": "library",
+      "sorries": 1,
+      "state": "red",
+      "evidence": {
+        "statement_hash": "f78d63ce7a57f157082e3061ab2f2b709378de3179ba7832899834699ccfb1d8",
+        "generated_proof_hash": null,
+        "lean_revision": null,
+        "mathlib_revision": null,
+        "build_result": null,
+        "print_axioms_output": null,
+        "comparator_result": null,
+        "independent_verification": null,
+        "human_review": {
+          "reviewer": null,
+          "date": null,
+          "status": null
+        }
+      }
+    },
+    "LargeSieve.sobolev_pointwise": {
+      "file": "LargeSieveLib/Analytic.lean",
+      "kind": "library",
+      "sorries": 1,
+      "state": "red",
+      "evidence": {
+        "statement_hash": "9f088ded0443db622dfcfda05280cdcd1366ed39392d5d1fc667a78e8a359aa2",
+        "generated_proof_hash": null,
+        "lean_revision": null,
+        "mathlib_revision": null,
+        "build_result": null,
+        "print_axioms_output": null,
+        "comparator_result": null,
+        "independent_verification": null,
+        "human_review": {
+          "reviewer": null,
+          "date": null,
+          "status": null
+        }
+      }
+    },
+    "LargeSieve.gallagher_sum": {
+      "file": "LargeSieveLib/Analytic.lean",
+      "kind": "library",
+      "sorries": 1,
+      "state": "red",
+      "evidence": {
+        "statement_hash": "55b54068179f087e5863614d772727084c06ef39f67048e9646f2bdf9c1db8f7",
+        "generated_proof_hash": null,
+        "lean_revision": null,
+        "mathlib_revision": null,
+        "build_result": null,
+        "print_axioms_output": null,
+        "comparator_result": null,
+        "independent_verification": null,
+        "human_review": {
+          "reviewer": null,
+          "date": null,
+          "status": null
+        }
+      }
+    },
+    "LargeSieve.expSumC_periodic": {
+      "file": "LargeSieveLib/Analytic.lean",
+      "kind": "library",
+      "sorries": 1,
+      "state": "red",
+      "evidence": {
+        "statement_hash": "e02e349c29e27444f68c1b00e3c8e8942dca4593e34265428e6634ed246da8af",
+        "generated_proof_hash": null,
+        "lean_revision": null,
+        "mathlib_revision": null,
+        "build_result": null,
+        "print_axioms_output": null,
+        "comparator_result": null,
+        "independent_verification": null,
+        "human_review": {
+          "reviewer": null,
+          "date": null,
+          "status": null
+        }
+      }
+    },
+    "LargeSieve.norm_expSumC": {
+      "file": "LargeSieveLib/Analytic.lean",
+      "kind": "library",
+      "sorries": 1,
+      "state": "red",
+      "evidence": {
+        "statement_hash": "a6bd0984eb4d8d444fd4b3e569605e3c28572ac21c253ec7278deb37108bf595",
+        "generated_proof_hash": null,
+        "lean_revision": null,
+        "mathlib_revision": null,
+        "build_result": null,
+        "print_axioms_output": null,
+        "comparator_result": null,
+        "independent_verification": null,
+        "human_review": {
+          "reviewer": null,
+          "date": null,
+          "status": null
+        }
+      }
+    },
+    "LargeSieve.hasDerivAt_expSumC": {
+      "file": "LargeSieveLib/Analytic.lean",
+      "kind": "library",
+      "sorries": 1,
+      "state": "red",
+      "evidence": {
+        "statement_hash": "523fcf160f6f9f7a76eda58a7854ed223fa863a2278575ce583441a939cd146d",
+        "generated_proof_hash": null,
+        "lean_revision": null,
+        "mathlib_revision": null,
+        "build_result": null,
+        "print_axioms_output": null,
+        "comparator_result": null,
+        "independent_verification": null,
+        "human_review": {
+          "reviewer": null,
+          "date": null,
+          "status": null
+        }
+      }
+    },
+    "LargeSieve.parseval_expSum": {
+      "file": "LargeSieveLib/Analytic.lean",
+      "kind": "library",
+      "sorries": 1,
+      "state": "red",
+      "evidence": {
+        "statement_hash": "4197e08501eb82acfb35548051bd574267d57af1b4507ba18a654f7426b8823f",
+        "generated_proof_hash": null,
+        "lean_revision": null,
+        "mathlib_revision": null,
+        "build_result": null,
+        "print_axioms_output": null,
+        "comparator_result": null,
+        "independent_verification": null,
+        "human_review": {
+          "reviewer": null,
+          "date": null,
+          "status": null
+        }
+      }
+    },
+    "LargeSieve.deriv_expSumC_sq_integral_le": {
+      "file": "LargeSieveLib/Analytic.lean",
+      "kind": "library",
+      "sorries": 1,
+      "state": "red",
+      "evidence": {
+        "statement_hash": "2d56e50c827d6dc1c79333309a37a8a483812063865eeb7fd754edda6055986e",
+        "generated_proof_hash": null,
+        "lean_revision": null,
+        "mathlib_revision": null,
+        "build_result": null,
+        "print_axioms_output": null,
+        "comparator_result": null,
+        "independent_verification": null,
+        "human_review": {
+          "reviewer": null,
+          "date": null,
+          "status": null
+        }
+      }
+    },
+    "LargeSieve.primitive_character_support_on_units": {
+      "file": "LargeSieveLib/Character.lean",
+      "kind": "library",
+      "sorries": 1,
+      "state": "red",
+      "evidence": {
+        "statement_hash": "1c88fb028b6880c3f186d30c6fd362aa23a6d986a813ece024501210cfd2a4ce",
+        "generated_proof_hash": null,
+        "lean_revision": null,
+        "mathlib_revision": null,
+        "build_result": null,
+        "print_axioms_output": null,
+        "comparator_result": null,
+        "independent_verification": null,
+        "human_review": {
+          "reviewer": null,
+          "date": null,
+          "status": null
+        }
+      }
+    },
+    "LargeSieve.norm_gaussSum_sq_of_isPrimitive": {
+      "file": "LargeSieveLib/Character.lean",
+      "kind": "library",
+      "sorries": 1,
+      "state": "red",
+      "evidence": {
+        "statement_hash": "fca0e63e384efdbe277a5b7ccd20e06dab8129df77ef2d8a8ae4f2ac917b4a2c",
+        "generated_proof_hash": null,
+        "lean_revision": null,
+        "mathlib_revision": null,
+        "build_result": null,
+        "print_axioms_output": null,
+        "comparator_result": null,
+        "independent_verification": null,
+        "human_review": {
+          "reviewer": null,
+          "date": null,
+          "status": null
+        }
+      }
+    },
+    "LargeSieve.charSum_eq_gaussSum_inv_mul_expSum": {
+      "file": "LargeSieveLib/Character.lean",
+      "kind": "library",
+      "sorries": 1,
+      "state": "red",
+      "evidence": {
+        "statement_hash": "cd7f3d60af4089111233588c51dc982f15f0595dd4bb15c5bebbbb9fe338046a",
+        "generated_proof_hash": null,
+        "lean_revision": null,
+        "mathlib_revision": null,
+        "build_result": null,
+        "print_axioms_output": null,
+        "comparator_result": null,
+        "independent_verification": null,
+        "human_review": {
+          "reviewer": null,
+          "date": null,
+          "status": null
+        }
+      }
+    },
+    "LargeSieve.primitiveCharSum_le": {
+      "file": "LargeSieveLib/Character.lean",
+      "kind": "library",
+      "sorries": 1,
+      "state": "red",
+      "evidence": {
+        "statement_hash": "7e492ff107826950d6bdeaa0573f6728b98a318cb296ec7015c518f4a2211fbd",
+        "generated_proof_hash": null,
+        "lean_revision": null,
+        "mathlib_revision": null,
+        "build_result": null,
+        "print_axioms_output": null,
+        "comparator_result": null,
+        "independent_verification": null,
+        "human_review": {
+          "reviewer": null,
+          "date": null,
+          "status": null
+        }
+      }
+    },
+    "LargeSieve.distZ_fraction_lower_bound": {
+      "file": "LargeSieveLib/Farey.lean",
+      "kind": "library",
+      "sorries": 1,
+      "state": "red",
+      "evidence": {
+        "statement_hash": "3ed813ff324ac211a32ab90be8d063f8e16cf2eb4d34f78b11341de601905a81",
+        "generated_proof_hash": null,
+        "lean_revision": null,
+        "mathlib_revision": null,
+        "build_result": null,
+        "print_axioms_output": null,
+        "comparator_result": null,
+        "independent_verification": null,
+        "human_review": {
+          "reviewer": null,
+          "date": null,
+          "status": null
+        }
+      }
+    },
+    "LargeSieve.reducedFraction_injective": {
+      "file": "LargeSieveLib/Farey.lean",
+      "kind": "library",
+      "sorries": 1,
+      "state": "red",
+      "evidence": {
+        "statement_hash": "13b1a839d0e1c249f3b64928fce70c89ff5febe875f1bc77df5ed7b20970dc6d",
+        "generated_proof_hash": null,
+        "lean_revision": null,
+        "mathlib_revision": null,
+        "build_result": null,
+        "print_axioms_output": null,
+        "comparator_result": null,
+        "independent_verification": null,
+        "human_review": {
+          "reviewer": null,
+          "date": null,
+          "status": null
+        }
+      }
+    },
+    "LargeSieve.farey_denominator_sets_pairwiseDisjoint": {
+      "file": "LargeSieveLib/Farey.lean",
+      "kind": "library",
+      "sorries": 1,
+      "state": "red",
+      "evidence": {
+        "statement_hash": "e9b1b7b6114edbd822df47ad562c367ead3039435b508b167d39c8771c0427dd",
+        "generated_proof_hash": null,
+        "lean_revision": null,
+        "mathlib_revision": null,
+        "build_result": null,
+        "print_axioms_output": null,
+        "comparator_result": null,
+        "independent_verification": null,
+        "human_review": {
+          "reviewer": null,
+          "date": null,
+          "status": null
+        }
+      }
+    },
+    "LargeSieve.sum_reducedFractions_eq_sum_fareySet": {
+      "file": "LargeSieveLib/Farey.lean",
+      "kind": "library",
+      "sorries": 1,
+      "state": "red",
+      "evidence": {
+        "statement_hash": "ee8adf677738e87bea807646492ae0a2c8242ed105cea935b473a72aad5d0281",
+        "generated_proof_hash": null,
+        "lean_revision": null,
+        "mathlib_revision": null,
+        "build_result": null,
+        "print_axioms_output": null,
+        "comparator_result": null,
+        "independent_verification": null,
+        "human_review": {
+          "reviewer": null,
+          "date": null,
+          "status": null
+        }
+      }
+    },
+    "LargeSieve.fareySet_isSpaced": {
+      "file": "LargeSieveLib/Farey.lean",
+      "kind": "library",
+      "sorries": 1,
+      "state": "red",
+      "evidence": {
+        "statement_hash": "a9554f39e602ca1afa8dcf5b7b295f6b87d8611cb861d1d5ef221fdd59e9808d",
+        "generated_proof_hash": null,
+        "lean_revision": null,
+        "mathlib_revision": null,
+        "build_result": null,
+        "print_axioms_output": null,
+        "comparator_result": null,
+        "independent_verification": null,
+        "human_review": {
+          "reviewer": null,
+          "date": null,
+          "status": null
+        }
+      }
+    },
+    "gaussSum_mulShift_of_isPrimitive": {
+      "file": null,
+      "kind": "mathlib-upstream",
+      "sorries": 0,
+      "state": "mathlib",
+      "evidence": null
+    },
+    "character_orthogonality": {
+      "file": null,
+      "kind": "mathlib-upstream",
+      "sorries": 0,
+      "state": "mathlib",
+      "evidence": null
+    }
+  }
+}
